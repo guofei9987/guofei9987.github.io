@@ -167,11 +167,19 @@
       "link": []
     },
     {
-      "title": "数据安全",
-      "org": "计算机行业协会",
+      "title": "数据安全工程师-高级",
+      "org": "中国计算机行业协会",
       "cat": "计算机",
       "date": "2023-07",
-      "image": "/pictures_for_blog/certification/cs/数据安全.jpg",
+      "image": "a/cert/cs/数据安全工程师-高级.jpg",
+      "link": []
+    },
+    {
+      "title": "数据安全评估师-中级",
+      "org": "中国计算机行业协会",
+      "cat": "计算机",
+      "date": "2023-07",
+      "image": "a/cert/cs/数据安全评估师-中级.jpg",
       "link": []
     },
     {
