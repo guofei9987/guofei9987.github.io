@@ -429,6 +429,19 @@
       "verify": "http://www.icourse163.org/verify/V242132000042#/verifyResult"
     },
     {
+      "title": "神奇的材料世界",
+      "platform": "中国大学MOOC",
+      "org": "武汉理工大学",
+      "cat": "其它",
+      "date": "2025-06",
+      "image": "/a/cert/mooc/神奇的材料世界证书.jpg",
+      "course_url": "https://www.icourse163.org/mooc/learn/WHUT-1003800004/",
+      "link": [
+        "https://www.icourse163.org/cert/Authority.htm?certNo=V250984000001"
+      ],
+      "verify": "http://www.icourse163.org/verify/V250984000001#/verifyResult"
+    },
+    {
       "title": "食品浪费防治",
       "org": "联合国气候变化组织",
       "cat": "其它",
