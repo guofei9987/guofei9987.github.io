@@ -23,15 +23,16 @@ permalink: /steam.html
 </a>
 
 <script>
-Promise.all([
-  fetch('/get_data/steam_data_total.json').then(r => r.json()),
-  fetch('/get_data/steam_data.json').then(r => r.json())
-])
-.then(([total, games]) => {
+fetch('/get_data/steam.json')
+.then(r => {
+  if (!r.ok) throw new Error(`Steam data: HTTP ${r.status}`);
+  return r.json();
+})
+.then(({ summary, games }) => {
 
   // 全部游戏的统计
   document.querySelector('#steam-count').textContent =
-    `共 ${total.total_games} 个游戏 | 总时长 ${total.total_playtime_str}`;
+    `共 ${summary.total_games} 个游戏 | 总时长 ${summary.total_playtime_str}`;
 
   // 这里只展示时长 >= 1 小时的游戏
   document.querySelector('#steam-grid').innerHTML = games.map(x => `
@@ -55,5 +56,9 @@ Promise.all([
       </div>
     </a>
   `).join('');
+})
+.catch(error => {
+  console.error(error);
+  document.querySelector('#steam-count').textContent = 'Steam 数据加载失败';
 });
 </script>
