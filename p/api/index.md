@@ -27,6 +27,7 @@ order: 9999
 | [/api/certification.json](https://www.guofei.site/api/certification.json) | 职业与专业证书 | `category`, `title`, `organization`, `link`, `image` |
 | [/api/posts.json](https://www.guofei.site/api/posts.json) | 全部技术文章 | `date`, `title`, `url`, `categories`, `tags` |
 | [/api/achievement.json](https://www.guofei.site/api/achievement.json) | 其它统计数据，如文章数、读书数、知乎赞同数、GitHub 的 Star 数等 | 各项计数值 |
+| [/get_data/steam.json](https://www.guofei.site/get_data/steam.json) | Steam 游戏库统计，含游戏时长与成就 | `summary`, `games`（`name`, `appid`, `playtime_forever`, `achieved`, `total_achievements`） |
 
 
 #### 三、示例用法
