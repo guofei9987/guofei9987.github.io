@@ -20,16 +20,18 @@ function contentEffects() {
     const headings = document.querySelectorAll("#content > h2, #content > h3, #content > h4, #content > h5, #content > h6");
     headings.forEach((current, i) => {
       const title_name = current.innerHTML;
-      const href = '#' + encodeURIComponent(current.id);
 
-      // 标题链接
-      current.innerHTML = `<a class='title_in_contend' href="${href}">${title_name}</a>`;
+      // 为标题元素设置 id 以便锚点定位
+      current.id = title_name;
+
+      // 修改标题内容为一个链接，点击后可以跳转到自身位置
+      current.innerHTML = `<a class='title_in_contend' href='#${title_name}'>${title_name}</a>`;
 
       // 根据标题级别计算缩进
       const tag = current.tagName.substr(-1);
       const div = document.createElement('div');
       div.style.marginLeft = (15 * (tag - 2)) + 'px';
-      div.innerHTML = `<a id='link${i}' href="${href}">${title_name}</a>`;
+      div.innerHTML = `<a id='link${i}' href='#${title_name}'>${title_name}</a>`;
       nav.appendChild(div);
     });
 
