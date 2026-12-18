@@ -1,12 +1,44 @@
 [  
   {
+  "name": "《加油吧，大脑！》",
+  "author": "黄翔",
+  "publisher":"",
+  "finish_date": "2026年12月19日",
+  "score": "❤❤❤",
+  "comments": "作者是复旦大学附属华山医院脑外科医生"
+  },
+  {
+  "name": "《无器械健身》",
+  "author": "",
+  "publisher":"",
+  "finish_date": "2026年11月24日",
+  "score": "❤❤❤",
+  "comments": ""
+  },
+  {
+  "name": "《我想重新解释历史》",
+  "author": "吴思",
+  "publisher":"中信出版社",
+  "finish_date": "2026年11月24日",
+  "score": "❤❤❤",
+  "comments": "吴思的29篇访谈"
+  },
+  {
+  "name": "《人口大逆转》",
+  "author": "查尔斯·古德哈特",
+  "publisher":"中信出版社",
+  "finish_date": "2026年11月21日",
+  "score": "❤❤❤",
+  "comments": ""
+  },
+  {
     "name": "《东京贫困女子》",
     "finish_date": "2026年11月15日",
     "author": "中村淳彦",
     "publisher":"",
     "score": "❤",
     "notes":"",
-    "comments": "只讲个体不讲群体，只讲故事不写规律，写社会问题但对社会管理或经济学一无所知，评价为小作文合集+猎奇故事会。"
+    "comments": "只讲个例不讲群体，只讲故事不写规律，写社会问题但对社会学或经济学都一无所知，评价为小作文合集+猎奇故事会。"
   },
   {
     "name": "《钢铁是怎样炼成的》",
@@ -223,6 +255,42 @@
   "score": "❤❤❤",
   "notes":"",
   "comments": "入门级读物，用故事简要介绍一些变态心理学的病症"
+  },
+  {
+  "name": "《大败局1》",
+  "finish_date": "2024年3月2日",
+  "author": "",
+  "publisher":"",
+  "score": "❤❤❤❤",
+  "notes":"",
+  "comments": "公司失败史。研究如何公司的失败，比研究公司的成功更有价值。"
+  },
+  {
+  "name": "《极简日本历史》",
+  "finish_date": "2024年3月2日",
+  "author": "",
+  "publisher":"",
+  "score": "❤❤❤",
+  "notes":"",
+  "comments": "快速了解历史"
+  },
+  {
+  "name": "《极简美国历史》",
+  "finish_date": "2024年2月25日",
+  "author": "",
+  "publisher":"",
+  "score": "❤❤❤",
+  "notes":"",
+  "comments": "快速了解历史"
+  },
+    {
+  "name": "《极简欧洲历史》",
+  "finish_date": "2024年2月24日",
+  "author": "",
+  "publisher":"",
+  "score": "❤❤❤",
+  "notes":"",
+  "comments": "快速了解历史"
   },
   {
   "name": "《叫魂：1768年中国妖术大恐慌》",
@@ -459,15 +527,6 @@
     "comments": "对二战过程有基本的认识了"
   },
   {
-    "name": "《编写高质量代码：改善Python程序的91个建议》",
-    "finish_date": "2022年11月2日",
-    "author": "张颖",
-    "publisher":"机械工业出版社",
-    "score": "❤❤❤❤",
-    "notes":"",
-    "comments": ""
-  },
-  {
     "name": "《漫画算法：小灰的算法之旅》",
     "finish_date": "2022年10月30日",
     "author": "苏杰",
@@ -614,6 +673,22 @@
   "finish_date": "2021年3月3日",
   "score": "❤❤❤❤",
   "comments": "教科书"
+},
+{
+  "name": "《统计数字会撒谎》",
+  "author": "达莱尔·哈夫",
+  "publisher":"",
+  "finish_date": "2021年3月13日",
+  "score": "❤❤❤❤❤",
+  "comments": "1954年成书的《How to Lie with Statistics》揭露了使用统计学耍花招的各种手段"
+},
+{
+  "name": "《数据造假理论》",
+  "author": "",
+  "publisher":"",
+  "finish_date": "2021年3月15日",
+  "score": "❤❤❤❤",
+  "comments": "2014年成书，是《How to Lie with Statistics》的现代演进"
 },
 {
   "name": "《大话重构》",
@@ -784,7 +859,7 @@
   "comments": "作者是伦敦大学神经科学博士神经科学专家，书本的趣味性、专业性都极佳，值得一看。"
 },
 {
-  "name": "《爱因斯坦大脑》",
+  "name": "《爱因斯坦的大脑》",
   "author": "探秘天下编写组",
   "publisher":"时事出版社",
   "finish_date": "2020年11月8日",
@@ -920,7 +995,7 @@
   "comments": "有些章节很精彩。"
 },
 {
-  "name": "《erp项目管理散记》",
+  "name": "《ERP项目管理散记》",
   "author": "田俊国",
   "publisher":"清华大学出版社",
   "finish_date": "2019年3月10日",
@@ -1224,7 +1299,7 @@
   "comments": "好书名不虚传，抽空可以重读。"
 },
 {
-  "name": "《改善Python程序的91个建议》",
+  "name": "《编写高质量代码：改善Python程序的91个建议》",
   "author": "张颖、赖勇浩",
   "publisher":"机械工业出版社",
   "finish_date": "2019年12月31日",
@@ -1360,6 +1435,14 @@
   "comments": ""
 },
 {
+  "name": "《创京东》",
+  "author": "",
+  "publisher":"",
+  "finish_date": "2018年6月22日",
+  "score": "❤❤❤",
+  "comments": "京东历史"
+},
+{
   "name": "《每个人都会死，但我总以为自己不会》",
   "author": "Thomas Cathcart / Daniel Klein",
   "publisher":"人民邮电出版社",
@@ -1464,12 +1547,12 @@
   "comments": "<a href ='https://github.com/guofei9987/Tensorflow-/tree/master/tensorflow_in_action'>代码仓库</a>"
 },
 {
-  "name": "异星歧途(The Road Not Taken)",
+  "name": "异星歧途",
   "author": "哈利·托特达夫(Harry Turtledove)",
   "publisher":"",
   "finish_date": "2018年11月27日",
   "score": "❤❤❤❤",
-  "comments": "八十亿疯狗出笼"
+  "comments": "(The Road Not Taken)。八十亿疯狗出笼"
 },
 {
   "name": "《宇宙的琴弦》",
@@ -1712,14 +1795,6 @@
   "comments": "微软技术面试心得"
 },
 {
-  "name": "《微时间管理术》",
-  "author": "彼得.布雷格曼",
-  "publisher":"",
-  "finish_date": "2017年4月6日",
-  "score": "❤",
-  "comments": "略水"
-},
-{
   "name": "《特朗普自传》",
   "author": "唐纳德·特朗普",
   "publisher":"中国青年出版社",
@@ -1888,6 +1963,14 @@
   "comments": "“我们是上帝，看在创造这个世界的份上，给点吃的吧”，衰老的上帝文明创造了童年的人类。衰老的第一个标志是寿命延长到四千岁，而思想在两千岁彻底僵化，这样新生命就很难出生和成长。衰老的第二个标志是机器摇篮时代，机器可以自我维护和更新，人就无需技术能力了。最后上帝还是走了，因为人们开始可怜上帝了。“一定要飞出去，尽最大可能往外飞，这样要花很多钱死很多人，但一定要飞出去，呆着不动等于自杀”，“上帝共创造了6个文明，另几个文明很凶残”，“多找几个星球洒下细菌海藻”。<br>“人啊，该考虑养老的事了”"
 },
 {
+  "name": "《优秀的绵羊》",
+  "author": "​[美]威廉·德雷谢维奇",
+  "publisher":"",
+  "finish_date": "2016年9月20日",
+  "score": "❤❤❤",
+  "comments": "耶鲁学生同质化。精英教育使得人们求稳，不愿意放弃全A，以换来思考的机会"
+},
+{
   "name": "《上帝掷骰子吗》",
   "author": "",
   "publisher":"",
@@ -2048,7 +2131,7 @@
   "comments": "五星好评！不需要任何基础便能读懂，强力推荐"
 },
 {
-  "name": "跌荡一百年",
+  "name": "《跌荡一百年》",
   "author": "吴晓波",
   "publisher":"",
   "finish_date": "2015年6月7日",
@@ -2064,7 +2147,7 @@
   "comments": ""
 },
 {
-  "name": "《黑天鹅》",
+  "name": "塔勒布：《黑天鹅》",
   "author": "",
   "publisher":"",
   "finish_date": "2015年4月20日",
@@ -2216,12 +2299,12 @@
   "comments": "对行业、方法的入门级介绍，新手值得看。"
 },
 {
-  "name": "《大博弈》(the Great Game)",
+  "name": "《大博弈》",
   "author": "",
   "publisher":"",
   "finish_date": "2014年4月20日",
   "score": "❤❤❤❤",
-  "comments": "详尽地写了华尔街历史。在每段历史的末尾，还对比了中国等国同一时期在做什么，读起来更有点意思了"
+  "comments": "(the Great Game) 详尽地写了华尔街历史。在每段历史的末尾，还对比了中国等国同一时期在做什么，读起来更有点意思了"
 },
 {
   "name": "《高盛眼中的世界》",
@@ -2264,7 +2347,7 @@
   "comments": "那时，觉得大数据好高大上，机器学习离我很远。3年后的现在我正做着这方面的工作。真是白云苍狗。"
 },
 {
-  "name": "《另类天才---走进天才症候群》",
+  "name": "《另类天才：走近天才症候群》",
   "author": "崔佛特",
   "publisher":"",
   "finish_date": "2014年11月20日",
@@ -2360,8 +2443,8 @@
   "comments": ""
 },
 {
-  "name": "孙子兵法",
-  "author": "老子",
+  "name": "《孙子兵法》",
+  "author": "",
   "publisher":"",
   "finish_date": "2004年6月20日",
   "score": "❤❤❤❤❤",
