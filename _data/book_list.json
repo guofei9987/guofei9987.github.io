@@ -2147,8 +2147,8 @@
   "comments": ""
 },
 {
-  "name": "塔勒布：《黑天鹅》",
-  "author": "",
+  "name": "《黑天鹅》",
+  "author": "塔勒布",
   "publisher":"",
   "finish_date": "2015年4月20日",
   "score": "❤❤❤❤❤",
@@ -2457,5 +2457,37 @@
   "finish_date": "2000年7月3日",
   "score": "❤❤❤❤❤",
   "comments": "小时候还是挺喜欢军事的，以当时的理解力，理解三十六计比理解孙子兵法容易很多。"
-}
+},
+  {
+    "name": "《思考，快与慢》",
+    "author": "丹尼尔·卡尼曼",
+    "publisher": "",
+    "finish_date": "",
+    "score": "",
+    "comments": ""
+  },
+  {
+    "name": "《知乎周刊：日常经济学》",
+    "author": "知乎",
+    "publisher": "",
+    "finish_date": "",
+    "score": "",
+    "comments": ""
+  },
+  {
+    "name": "《赤裸裸的统计学》",
+    "author": "查尔斯·惠伦",
+    "publisher": "",
+    "finish_date": "",
+    "score": "",
+    "comments": ""
+  },
+  {
+    "name": "《产业经济学》",
+    "author": "肖志兴",
+    "publisher": "中国人民大学出版社",
+    "finish_date": "2014年11月21日",
+    "score": "",
+    "comments": ""
+  }
 ]
