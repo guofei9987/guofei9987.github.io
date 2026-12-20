@@ -683,14 +683,6 @@
   "comments": "1954年成书的《How to Lie with Statistics》揭露了使用统计学耍花招的各种手段"
 },
 {
-  "name": "《数据造假理论》",
-  "author": "",
-  "publisher":"",
-  "finish_date": "2021年3月15日",
-  "score": "❤❤❤❤",
-  "comments": "2014年成书，是《How to Lie with Statistics》的现代演进"
-},
-{
   "name": "《大话重构》",
   "author": "范钢",
   "publisher":"人民邮电出版社",
@@ -960,7 +952,7 @@
   "publisher":"",
   "finish_date": "2019年2月19日",
   "score": "❤❤❤",
-  "comments": "知己知彼"
+  "comments": "2014年成书，是《How to Lie with Statistics》的现代演进"
 },
 {
   "name": "《佛祖都说了些什么》",
@@ -2484,7 +2476,7 @@
   },
   {
     "name": "《产业经济学》",
-    "author": "肖志兴",
+    "author": "肖兴志",
     "publisher": "中国人民大学出版社",
     "finish_date": "2014年11月21日",
     "score": "❤❤❤❤❤",
