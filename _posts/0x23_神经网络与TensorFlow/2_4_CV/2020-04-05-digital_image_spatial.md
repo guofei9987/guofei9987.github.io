@@ -142,7 +142,7 @@ $$
 
 然后两种聚合方式 $M(x,y)=\sqrt{g_x^2+g_y^2}, M(x,y)=\mid g_x \mid + \mid g_y \mid $
 
-#### Soble
+#### Sobel
 
 $$g_x=\left [ \begin{array}{ccc}
 -1&-2&-1\\
