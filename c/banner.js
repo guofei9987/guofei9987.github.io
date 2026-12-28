@@ -60,17 +60,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 页面加载完后生成文章目录
   contentEffects();
-
-  // Latex 支持
-  // 下面是 KaTex版本
-  // renderMathInElement(document.body)
-
-  // 需要展示单 dollar 符号
-  renderMathInElement(document.body, {
-    delimiters: [
-      { left: '$$', right: '$$', display: false },
-      { left: '$', right: '$', display: false },
-      { left: '\\(', right: '\\)', display: false }
-    ]
-  });
 });

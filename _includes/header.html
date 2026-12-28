@@ -12,16 +12,28 @@
 <link rel="stylesheet" href="/c/rouge.css">
 
 
-<!-- LaTeX支持 -->
-
+<!-- LaTeX 支持 -->
 <link rel="stylesheet" href="/public/katex/katex.min.css">
-
-<!-- The loading of KaTeX is deferred to speed up page rendering -->
 <script defer src="/public/katex/katex.min.js"></script>
-
-<!-- To automatically render math in text elements, include the auto-render extension: -->
-<script defer src="/public/katex/auto-render.min.js"  crossorigin="anonymous"
-    onload="renderMathInElement(document.body);"></script>
-
+<script defer src="/public/katex/auto-render.min.js" crossorigin="anonymous"></script>
 
 <script src="/c/banner.js"></script>
+<script>
+  // 先让 banner.js 用原始标题生成目录和锚点，再统一渲染目录和正文中的公式。
+  document.addEventListener('DOMContentLoaded', () => {
+    if (!window.katex || !window.renderMathInElement) return;
+    renderMathInElement(document.body, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '\\[', right: '\\]', display: true },
+        { left: '\\begin{equation}', right: '\\end{equation}', display: true },
+        { left: '\\begin{align}', right: '\\end{align}', display: true },
+        { left: '\\begin{alignat}', right: '\\end{alignat}', display: true },
+        { left: '\\begin{gather}', right: '\\end{gather}', display: true },
+        { left: '\\begin{CD}', right: '\\end{CD}', display: true }
+      ]
+    });
+  });
+</script>
