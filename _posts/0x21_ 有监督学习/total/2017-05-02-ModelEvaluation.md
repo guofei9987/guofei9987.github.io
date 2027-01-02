@@ -174,7 +174,10 @@ print(metrics.classification_report(test_target, test_est))#计算评估指标
 功能：  
 打印这四个指标：precision    recall  f1-score   support
 
-### 混淆矩阵
+
+--------------------
+
+**混淆矩阵**
 
 参见[SVM](http://www.guofei.site/2017/09/28/svm.html#title8)
 
@@ -183,7 +186,9 @@ from sklearn import metrics
 cm = metrics.confusion_matrix(y, y_predict)  # 训练样本的混淆矩阵
 ```
 
-### ROC
+--------------------
+
+**ROC**
 ```py
 fpr_test, tpr_test, th_test = metrics.roc_curve(test_target, test_est_p)
 fpr_train, tpr_train, th_train = metrics.roc_curve(train_target, train_est_p)
@@ -327,11 +332,16 @@ y_train_predict = model.predict(X_train)
 
 ### 4. 评价
 这里重点写评价指标
-#### score
+
+
+**score**
+
 ```python
 model.score(X_train, y_train), model.score(X_test, y_test)
 ```
-#### 混淆矩阵
+
+**混淆矩阵**
+
 ```python
 metrics.confusion_matrix(y_test, y_test_predict, labels=[0,1]) # label可以控制显示哪些标签，用于多分类中
 ```
@@ -341,7 +351,7 @@ metrics.confusion_matrix(y_test, y_test_predict, labels=[0,1]) # label可以控�
        [ 3, 97]])
 ```
 
-#### 很多指标
+**很多指标**
 - accuracy_score: metrics.accuracy_score(test_target, test_predict)
 - precision_score:metrics.precision_score(test_target, test_predict)
 - recall_score:metrics.recall_score(test_target, test_predict)
